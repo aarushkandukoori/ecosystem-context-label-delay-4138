@@ -1,0 +1,14 @@
+{
+  "auc_session_only": 0.7708,
+  "auc_local_only": 0.8498,
+  "auc_rate_lag1_w7": 0.8495,
+  "auc_rate_lag7_w7": 0.8578,
+  "auc_reuse_w7": 0.8487,
+  "rec5_local_only": 0.4621,
+  "rec5_rate_lag1_w7": 0.4515,
+  "rec5_rate_lag7_w7": 0.4835,
+  "rec5_reuse_w7": 0.4504,
+  "test_sessions_per_seed": 4320.0,
+  "test_fraud_per_seed": 219.3333,
+  "seeds": 3
+}
